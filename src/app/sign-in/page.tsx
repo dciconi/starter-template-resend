@@ -1,0 +1,9 @@
+import { SignIn } from "@/components/sign-in";
+
+export default function SignInPage() {
+  return (
+    <div className="flex min-h-[calc(100dvh-3.5rem)] items-center justify-center px-4">
+      <SignIn />
+    </div>
+  );
+}
